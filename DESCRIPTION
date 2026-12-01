@@ -19,6 +19,7 @@ Imports:
     curl,
     httr,
     rvest (>= 1.0.0),
+    magrittr,
     lubridate,
     stringi,
     jsonlite,

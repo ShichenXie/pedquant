@@ -22,7 +22,8 @@ dim_nbs_db = function() {
 
 
 
-#' @importFrom rvest read_html html_nodes html_text html_attr html_table %>% 
+#' @importFrom rvest read_html html_nodes html_text html_attr html_table
+#' @importFrom magrittr %>%
 nbs_read_json = function(url, eng=FALSE) {
   dt = read_html(url) %>% 
     html_nodes('pre') %>% 
